@@ -4,7 +4,7 @@ import type { PostCopy } from '../journal/post';
    REVIEW — Francesco, confirm these before this post is published.
    Its route is `draft: true` until you do.
 
-   1. OVERLAP WITH REBASE'S OWN BLOG. rebase.pro published "Your
+   1. OVERLAP WITH REBASE'S OWN BLOG. corabase.dev published "Your
       backend's security should not depend on remembering to check"
       on 2026-08-23, which makes the same argument. This post is
       deliberately the mechanical half — what a rule compiles to,
@@ -18,11 +18,11 @@ import type { PostCopy } from '../journal/post';
       and the role name are not documented in the same place. Say if
       the file paths should go.
    3. "REBASE IS IN PUBLIC BETA." Taken from the closing line of the
-      rebase.pro post. The repository is at 0.19.1 and its
+      corabase.dev post. The repository is at 0.19.1 and its
       compatibility page sets out what may change. Confirm that is
       still the right way to describe it.
    4. rls-check DATES. The package first appears on npm on
-      2026-07-27 and was announced on rebase.pro on 2026-08-23. I
+      2026-07-27 and was announced on corabase.dev on 2026-08-23. I
       use the announcement date in the text because that is the one
       a reader can check. Tell me if the July date is the one you
       would rather state.
@@ -68,21 +68,21 @@ import type { PostCopy } from '../journal/post';
 export const rowLevelSecurityEn: PostCopy = {
   title: 'Where we put the access rules, and why it is Postgres',
   standfirst:
-    'In Rebase the same collection file that generates the schema and the API generates the row-level security policies. This is the mechanical account of what that produces.',
+    'In Corabase the same collection file that generates the schema and the API generates the row-level security policies. This is the mechanical account of what that produces.',
   dateLabel: '9 September 2026',
 
   sections: [
     {
       body: [
         'Every authorization bug we have shipped had the same shape: not a bypass, a missing line. A route added in a hurry that queried the table directly. A join that reached through a protected table into an unprotected one. The code was not wrong, it was absent, and absence has no stack trace.',
-        'That argument is made at length on [Rebase’s own blog](https://rebase.pro/blog/2026-08-23-security-that-does-not-depend-on-remembering/), so this is the other half: what the decision actually compiles to, which module enforces it, and the two places we deliberately did not put it.',
+        'That argument is made at length on [Corabase’s own blog](https://corabase.dev/blog/2026-08-23-security-that-does-not-depend-on-remembering/), so this is the other half: what the decision actually compiles to, which module enforces it, and the two places we deliberately did not put it.',
       ],
     },
     {
       heading: 'What a rule compiles to',
       body: [
         'A collection is a TypeScript file. Alongside its fields it declares securityRules, and the shortest useful pair is two lines: an operation "select" with access "public", and operations insert, update and delete with an ownerField of "authorId". The second compiles to USING (author_id = rebase.uid()), attached to the table as a Postgres policy and applied by the same migration that creates the column.',
-        'Three functions carry the caller into SQL — rebase.uid(), rebase.roles() and rebase.jwt() — and the backend sets them per transaction. Beyond the shortcuts there is a builder: policy.existsIn compiles a membership test to one correlated EXISTS subquery rather than a per-row lookup. The whole surface is in [the security rules page](https://rebase.pro/docs/collections/security-rules/).',
+        'Three functions carry the caller into SQL — rebase.uid(), rebase.roles() and rebase.jwt() — and the backend sets them per transaction. Beyond the shortcuts there is a builder: policy.existsIn compiles a membership test to one correlated EXISTS subquery rather than a per-row lookup. The whole surface is in [the security rules page](https://corabase.dev/docs/collections/security-rules/).',
         'One detail in that page is worth repeating because it is the premise everything else rests on: ownerField compares a column to the caller’s id, it does not fill that column in. The column has to be declared with autoValue "user_on_create", so the driver stamps the acting user on insert and overwrites whatever the request body sent. A column the caller supplies is a column the caller can lie about.',
       ],
     },
@@ -96,7 +96,7 @@ export const rowLevelSecurityEn: PostCopy = {
     {
       heading: 'The tables it refuses to serve',
       body: [
-        'Rebase can also be pointed at a database it did not create, and introspect it. That is where a default has to be chosen, and the option is called unprotectedTables. It defaults to excluding them: a table found with row-level security switched off is not served at all, and every exclusion is logged with the SQL that would protect it.',
+        'Corabase can also be pointed at a database it did not create, and introspect it. That is where a default has to be chosen, and the option is called unprotectedTables. It defaults to excluding them: a table found with row-level security switched off is not served at all, and every exclusion is logged with the SQL that would protect it.',
         'The reasoning is written next to the code that reads the catalogue. Every authenticated request runs as rebase_user, and that role is granted DML on the schema — so serving a table with no policies hands every row to every signed-in user. Excluding it is not caution, it is the only honest reading of what the table says about itself. The default state of a new table is nobody, and you move it deliberately.',
       ],
     },
@@ -110,8 +110,8 @@ export const rowLevelSecurityEn: PostCopy = {
     {
       heading: 'Two names for one thing is how it leaks',
       body: [
-        'Version [0.13.0](https://github.com/rebasepro/rebase/releases/tag/v0.13.0) removed rebase.data in favour of rebase.dataAsAdmin. They were the same accessor. The problem was the name: on a browser client, data is what you call the user-scoped accessor, so one expression meant "whatever this person may read" in the front end and "everything, no policies" on the server, and both read fine at the call site. The server client type now omits the property, so the old spelling is a compile error rather than a silent privilege — while the property still exists at runtime, so untyped JavaScript does not break.',
-        '[0.10.0](https://github.com/rebasepro/rebase/releases/tag/v0.10.0), three weeks earlier, was the same class of problem pointing the other way: the authenticated person was uid in the domain model and in the policies, and userId in the JWT claim and the request context, so a route handler and a hook two frames apart saw them under different keys, and three unrelated places had independently grown the same defensive fallback to cope. Neither release fixed a vulnerability. Both removed the conditions for one.',
+        'Version [0.13.0](https://github.com/corabase/corabase/releases/tag/v0.13.0) removed rebase.data in favour of rebase.dataAsAdmin. They were the same accessor. The problem was the name: on a browser client, data is what you call the user-scoped accessor, so one expression meant "whatever this person may read" in the front end and "everything, no policies" on the server, and both read fine at the call site. The server client type now omits the property, so the old spelling is a compile error rather than a silent privilege — while the property still exists at runtime, so untyped JavaScript does not break.',
+        '[0.10.0](https://github.com/corabase/corabase/releases/tag/v0.10.0), three weeks earlier, was the same class of problem pointing the other way: the authenticated person was uid in the domain model and in the policies, and userId in the JWT claim and the request context, so a route handler and a hook two frames apart saw them under different keys, and three unrelated places had independently grown the same defensive fallback to cope. Neither release fixed a vulnerability. Both removed the conditions for one.',
       ],
     },
     {
@@ -125,7 +125,7 @@ export const rowLevelSecurityEn: PostCopy = {
     {
       heading: 'Checking a database you already have',
       body: [
-        'None of this requires taking our word for it, or using Rebase. We published [rls-check](https://rebase.pro/docs/rls-check/) in August 2026: fifteen checks against any Postgres — Supabase, Neon, RDS, Cloud SQL, a container on a laptop — from read-only catalogue queries, sending nothing anywhere.',
+        'None of this requires taking our word for it, or using Corabase. We published [rls-check](https://corabase.dev/docs/rls-check/) in August 2026: fifteen checks against any Postgres — Supabase, Neon, RDS, Cloud SQL, a container on a laptop — from read-only catalogue queries, sending nothing anywhere.',
         'It looks for the failures that actually leak rather than the ones that are easy to test for: a table granted to an anonymous role with row-level security off; a permissive policy that is true for every row; a policy shaped like "there is a signed-in user", which separates signed-in from signed-out and scopes nothing beyond that; a view reading past the policies on its base tables; an unprotected junction between two protected endpoints; a SECURITY DEFINER routine with an unpinned search path; a grant to PUBLIC.',
         'It is the same list this design is built to make unreachable, which is why it is worth running against a database we had nothing to do with.',
       ],

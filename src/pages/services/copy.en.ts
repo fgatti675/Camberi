@@ -20,7 +20,7 @@ export const servicesEn = {
   blurbs: [
     'The processes your team runs by hand — the spreadsheet re-keyed on Monday, the report assembled from four dashboards, the approval that lives in an inbox — built so they keep running without a babysitter. LLM features included, and those ship with an evaluation set, a cost per run and a defined fallback.',
     'The whole product, with design, frontend, backend and infrastructure owned by one team: zero to production, or the rewrite of a v1 that can no longer be extended. Including the regulated kind, where the data is medical and the architecture has to survive scrutiny.',
-    'The layer underneath. Schema design, migrations off a managed backend you have outgrown, access rules enforced by Postgres rather than by application code, and admin tooling your operations team can actually use — plus FireCMS and Rebase implementation from the people who wrote the frameworks.',
+    'The layer underneath. Schema design, migrations off a managed backend you have outgrown, access rules enforced by Postgres rather than by application code, and admin tooling your operations team can actually use — plus FireCMS and Corabase implementation from the people who wrote the frameworks.',
     'Two weeks, a proper read of your stack, and a document that ranks what is wrong by what it is costing you. Written so your own team can act on it without us, which is often the right outcome.',
   ],
 

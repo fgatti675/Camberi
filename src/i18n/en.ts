@@ -33,7 +33,7 @@ export const en = {
     titleTop: 'We build software',
     titleBottom: 'that earns its keep.',
     intro:
-      'A product engineering studio. For over a decade we’ve built and shipped our own products — like FireCMS and Rebase — and we bring that same depth to yours.',
+      'A product engineering studio. For over a decade we’ve built and shipped our own products — like FireCMS and Corabase — and we bring that same depth to yours.',
     primary: 'Start a project',
     secondary: 'See our work',
     scrollCue: 'Scroll',
@@ -58,8 +58,8 @@ export const en = {
       {
         from: 'A Postgres database you already own',
         to: 'A complete backend, with the access rules enforced by Postgres itself',
-        product: 'Rebase',
-        href: 'https://rebase.pro',
+        product: 'Corabase',
+        href: 'https://corabase.dev',
       },
       {
         from: 'A Firebase collection',
@@ -201,7 +201,7 @@ export const en = {
         { value: 'RLS', label: 'access enforced by Postgres, not app code' },
         { value: '1 repo', label: 'public site, backend and admin panel' },
       ],
-      stack: ['Astro', 'React', 'Rebase', 'Postgres', 'Cloud Run'],
+      stack: ['Astro', 'React', 'Corabase', 'Postgres', 'Cloud Run'],
     },
 
     dataki:
@@ -242,7 +242,7 @@ export const en = {
         title: 'Data platform, Postgres and admin tooling',
         weeks: [1, 8],
         description:
-          'Schema design, painful migrations, row-level security, and getting off a managed backend you have outgrown without a weekend of downtime. Plus FireCMS and Rebase implementation from the people who wrote the frameworks.',
+          'Schema design, painful migrations, row-level security, and getting off a managed backend you have outgrown without a weekend of downtime. Plus FireCMS and Corabase implementation from the people who wrote the frameworks.',
         scope: 'Typically 1–8 weeks',
       },
       {
@@ -308,15 +308,15 @@ export const en = {
       'Three engineers who have been building things together for years.',
     francesco: {
       role: 'Engineering · FireCMS',
-      bio: 'Creator and maintainer of FireCMS, co-author of Rebase. Nearly four thousand commits of it in public, which is a slightly uncomfortable but very honest CV.',
+      bio: 'Creator and maintainer of FireCMS, co-author of Corabase. Nearly four thousand commits of it in public, which is a slightly uncomfortable but very honest CV.',
     },
     mattia: {
       role: 'Product & engineering · medicalmotion',
       bio: 'Co-founded Camberi and has led the technology behind medicalmotion since its first version — the patient app, the clinical tooling and the data platform underneath.',
     },
     marian: {
-      role: 'Engineering · Rebase',
-      bio: 'Co-author of Rebase, the Postgres backend we build in the open, and a contributor to FireCMS. Backend and infrastructure — which is where most products actually break.',
+      role: 'Engineering · Corabase',
+      bio: 'Co-author of Corabase, the Postgres backend we build in the open, and a contributor to FireCMS. Backend and infrastructure — which is where most products actually break.',
     },
     specialists: {
       title: 'And a short list of specialists',

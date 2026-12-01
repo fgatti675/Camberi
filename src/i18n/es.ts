@@ -39,7 +39,7 @@ export const es: Dict = {
     titleTop: 'Hacemos software',
     titleBottom: 'que se paga solo.',
     intro:
-      'Un estudio de ingeniería de producto en Madrid. Llevamos más de diez años haciendo y manteniendo productos propios —FireCMS, Rebase— y el tuyo lo trabajamos igual.',
+      'Un estudio de ingeniería de producto en Madrid. Llevamos más de diez años haciendo y manteniendo productos propios —FireCMS, Corabase— y el tuyo lo trabajamos igual.',
     primary: 'Empezar un proyecto',
     secondary: 'Ver lo que hemos hecho',
     scrollCue: 'Baja',
@@ -59,8 +59,8 @@ export const es: Dict = {
       {
         from: 'Una base de datos Postgres que ya es tuya',
         to: 'Un backend completo, con los permisos aplicados por el propio Postgres',
-        product: 'Rebase',
-        href: 'https://rebase.pro',
+        product: 'Corabase',
+        href: 'https://corabase.dev',
       },
       {
         from: 'Una colección de Firebase',
@@ -199,7 +199,7 @@ export const es: Dict = {
         { value: 'RLS', label: 'permisos aplicados por Postgres, no por código' },
         { value: '1 repo', label: 'web pública, backend y panel de administración' },
       ],
-      stack: ['Astro', 'React', 'Rebase', 'Postgres', 'Cloud Run'],
+      stack: ['Astro', 'React', 'Corabase', 'Postgres', 'Cloud Run'],
     },
 
     dataki:
@@ -238,7 +238,7 @@ export const es: Dict = {
         title: 'Plataforma de datos, Postgres y herramientas internas',
         weeks: [1, 8],
         description:
-          'Diseño de esquemas, migraciones dolorosas, row-level security y salir de un backend gestionado que se te ha quedado pequeño sin pasar un fin de semana caído. Y la implantación de FireCMS y Rebase, hecha por quienes escribieron los frameworks.',
+          'Diseño de esquemas, migraciones dolorosas, row-level security y salir de un backend gestionado que se te ha quedado pequeño sin pasar un fin de semana caído. Y la implantación de FireCMS y Corabase, hecha por quienes escribieron los frameworks.',
         scope: 'Normalmente 1–8 semanas',
       },
       {
@@ -304,15 +304,15 @@ export const es: Dict = {
       'Tres ingenieros en Madrid que llevan años trabajando juntos.',
     francesco: {
       role: 'Ingeniería · FireCMS',
-      bio: 'Creador y maintainer de FireCMS, y coautor de Rebase. Cerca de cuatro mil commits suyos en público, que es un CV algo incómodo pero muy honesto.',
+      bio: 'Creador y maintainer de FireCMS, y coautor de Corabase. Cerca de cuatro mil commits suyos en público, que es un CV algo incómodo pero muy honesto.',
     },
     mattia: {
       role: 'Producto e ingeniería · medicalmotion',
       bio: 'Cofundó Camberi y lleva la tecnología de medicalmotion desde la primera versión: la app del paciente, las herramientas clínicas y la plataforma de datos que hay debajo.',
     },
     marian: {
-      role: 'Ingeniería · Rebase',
-      bio: 'Coautor de Rebase, el backend sobre Postgres que hacemos en abierto, y colaborador de FireCMS. Backend e infraestructura, que es donde se rompen los productos de verdad.',
+      role: 'Ingeniería · Corabase',
+      bio: 'Coautor de Corabase, el backend sobre Postgres que hacemos en abierto, y colaborador de FireCMS. Backend e infraestructura, que es donde se rompen los productos de verdad.',
     },
     specialists: {
       title: 'Y una lista corta de especialistas',

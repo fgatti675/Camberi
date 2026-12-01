@@ -20,7 +20,7 @@ export type NeatConfig = Record<string, unknown>;
    This one is bound to `camberi.com`, so it validates on the deployed site
    and not on localhost: expect the watermark to still show in dev. It is
    also not a secret — a domain-bound product key ships in the client
-   bundle by design, exactly as rebase.pro's does. Every gradient on the
+   bundle by design, exactly as corabase.dev's does. Every gradient on the
    page picks this up through LICENSED below. */
 const LICENSE_KEY: string | undefined =
     "NEAT-eyJkb21haW4iOiJjYW1iZXJpLmNvbSIsImVtYWlsIjoiZnJhbmNlc2NvQGZpcmVjbXMuY28iLCJpYXQiOjE3ODc1MTQwNTN9.4Q5djFVzEQrq52svlHd4w8H592CHMnfPrY7FEjHzTs2CqLE1rvNHxrq6JZvc3eUv6eAOZyysUsusIm7cTWcKGA";

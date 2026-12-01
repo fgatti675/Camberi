@@ -43,7 +43,7 @@ export const securityEs: SecurityCopy = {
       id: 'access',
       title: 'Dónde se aplica el control de acceso',
       body: [
-        'Cuando diseñamos nosotros la capa de datos, la autorización la aplica la base de datos y no el código de la aplicación. Rebase —el backend sobre Postgres que escribimos y mantenemos, tanto para nuestros productos como para los sistemas de cliente construidos sobre él— pone cada regla de acceso en row-level security de Postgres, de modo que un endpoint al que se le olvide una comprobación no puede devolver las filas de otro inquilino. Los datos multiinquilino de SustenTalent están separados así.',
+        'Cuando diseñamos nosotros la capa de datos, la autorización la aplica la base de datos y no el código de la aplicación. Corabase —el backend sobre Postgres que escribimos y mantenemos, tanto para nuestros productos como para los sistemas de cliente construidos sobre él— pone cada regla de acceso en row-level security de Postgres, de modo que un endpoint al que se le olvide una comprobación no puede devolver las filas de otro inquilino. Los datos multiinquilino de SustenTalent están separados así.',
         'Es una preferencia de arquitectura con un motivo detrás: el middleware es justo la parte del sistema que se refactoriza, y una regla que vive en el planificador de consultas sobrevive a la refactorización. Es además la parte de nuestro trabajo más fácil de verificar, porque las políticas están en el esquema y el esquema es vuestro.',
       ],
     },

@@ -11,12 +11,12 @@ export const route: Route = {
     en: {
       title: 'Journal — Camberi',
       description:
-        'Notes on decisions in our own code: how FireCMS ships breaking changes across installations we cannot see, and why Rebase puts its access rules in Postgres.',
+        'Notes on decisions in our own code: how FireCMS ships breaking changes across installations we cannot see, and why Corabase puts its access rules in Postgres.',
     },
     es: {
       title: 'Cuaderno — Camberi',
       description:
-        'Apuntes sobre decisiones de nuestro propio código: cómo publica FireCMS cambios que rompen en instalaciones que no vemos, y por qué Rebase pone sus reglas de acceso en Postgres.',
+        'Apuntes sobre decisiones de nuestro propio código: cómo publica FireCMS cambios que rompen en instalaciones que no vemos, y por qué Corabase pone sus reglas de acceso en Postgres.',
     },
   },
 };

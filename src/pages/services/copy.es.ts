@@ -16,7 +16,7 @@ export const servicesEs: ServicesCopy = {
   blurbs: [
     'Los procesos que tu equipo hace a mano —el Excel que se rellena el lunes, el informe que sale de juntar cuatro dashboards, la aprobación que vive en una bandeja de entrada— montados para que funcionen sin que nadie esté encima. También funciones con LLM, que salen con set de evaluación, coste por ejecución y un plan B definido.',
     'El producto entero, con diseño, frontend, backend e infraestructura en un solo equipo: de cero a producción, o la reescritura de una v1 que ya no se puede ampliar. También del tipo regulado, con datos médicos y una arquitectura que tiene que aguantar una auditoría.',
-    'La capa de debajo. Diseño de esquemas, salir de un backend gestionado que se te ha quedado pequeño, permisos aplicados por Postgres y no por el código de la aplicación, y un panel que tu equipo de operaciones sí puede usar. Y la implantación de FireCMS y Rebase, hecha por quienes escribieron los frameworks.',
+    'La capa de debajo. Diseño de esquemas, salir de un backend gestionado que se te ha quedado pequeño, permisos aplicados por Postgres y no por el código de la aplicación, y un panel que tu equipo de operaciones sí puede usar. Y la implantación de FireCMS y Corabase, hecha por quienes escribieron los frameworks.',
     'Dos semanas, una lectura seria de tu stack y un documento que ordena lo que está mal por lo que te cuesta. Escrito para que tu propio equipo pueda ejecutarlo sin nosotros, que muchas veces es el resultado correcto.',
   ],
 

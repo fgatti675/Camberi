@@ -12,12 +12,12 @@ export const route: Route = {
     en: {
       title: 'Where we put the access rules, and why it is Postgres — Camberi',
       description:
-        'In Rebase, one collection file generates the schema, the API and the row-level security policies. What a rule compiles to, which tables the server refuses to serve, and what the model deliberately does not cover.',
+        'In Corabase, one collection file generates the schema, the API and the row-level security policies. What a rule compiles to, which tables the server refuses to serve, and what the model deliberately does not cover.',
     },
     es: {
       title: 'Dónde ponemos las reglas de acceso, y por qué en Postgres — Camberi',
       description:
-        'En Rebase, un solo fichero de colección genera el esquema, la API y las políticas de row-level security. En qué se convierte una regla, qué tablas se niega a servir el servidor y qué deja fuera el modelo a propósito.',
+        'En Corabase, un solo fichero de colección genera el esquema, la API y las políticas de row-level security. En qué se convierte una regla, qué tablas se niega a servir el servidor y qué deja fuera el modelo a propósito.',
     },
   },
 };

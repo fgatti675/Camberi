@@ -33,7 +33,7 @@ export const CARD_DARK_HOVER =
    Firebase serves images with `max-age=604800`, and these live at stable
    filenames — so replacing one keeps the old file on every returning
    visitor's machine for a week. That is exactly what happened when
-   Rebase's mark changed: the origin was correct and browsers went on
+   Corabase's mark changed: the origin was correct and browsers went on
    drawing the previous logo. Bump this whenever a file under /brand
    changes content without changing its name. */
 const BRAND_VERSION = 3;

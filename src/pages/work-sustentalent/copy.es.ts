@@ -85,7 +85,7 @@ export const sustentalentEs: SustentalentCopy = {
     body: ['Tres desplegables desde un solo repositorio y un CI que pasa el typecheck de los tres.'],
     items: [
       'La bolsa pública: Astro, con islas de React solo donde la página tiene que hacer algo. Se pinta entera para quien no ha entrado, que es un requisito y no una optimización.',
-      'El backend y el panel: Rebase sobre Cloud Run, contra Cloud SQL Postgres, sirviendo a la vez el plano de datos y el panel donde vive el equipo.',
+      'El backend y el panel: Corabase sobre Cloud Run, contra Cloud SQL Postgres, sirviendo a la vez el plano de datos y el panel donde vive el equipo.',
       'Colas deducidas —vacantes por revisar, empresas por contactar, candidatos por contestar— ordenadas por lo que merece atención y no por orden de llegada.',
       'Crons entre semana: rascar vacantes, enriquecer la empresa que hay detrás de cada oferta, retirar ofertas caducadas y consultar el buzón.',
       'Un buzón compartido que envía y recibe dentro del panel por SMTP e IMAP y que a propósito no borra, ni archiva, ni marca nada como leído en el Gmail del equipo. Una integración que te mete la mano en el buzón es una integración que acabas apagando.',
@@ -117,9 +117,9 @@ export const sustentalentEs: SustentalentCopy = {
     stackLabel: 'Stack',
   },
   facts,
-  stack: ['Astro', 'React', 'Rebase', 'Cloud Run', 'Cloud SQL Postgres', 'Firebase Hosting'],
+  stack: ['Astro', 'React', 'Corabase', 'Cloud Run', 'Cloud SQL Postgres', 'Firebase Hosting'],
   factsNote: [
-    'Rebase, el backend sobre el que corre todo esto, es [nuestro](https://rebase.pro) y es open source: por eso las reglas de acceso las impone Postgres y no un middleware, y por eso nadie nos necesita a nosotros para seguir manteniéndolo.',
+    'Corabase, el backend sobre el que corre todo esto, es [nuestro](https://corabase.dev) y es open source: por eso las reglas de acceso las impone Postgres y no un middleware, y por eso nadie nos necesita a nosotros para seguir manteniéndolo.',
   ],
 
   /* ── Hueco para el testimonio ───────────────────────────────

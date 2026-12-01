@@ -1,7 +1,7 @@
 import { CONTAINER } from './ui';
 import { t } from '../i18n';
 
-/* Teams running products on software we wrote — the set FireCMS and Rebase
+/* Teams running products on software we wrote — the set FireCMS and Corabase
    list publicly, exported as one-colour silhouettes so the wall reads as a
    single typographic line rather than seventeen brand palettes.
 

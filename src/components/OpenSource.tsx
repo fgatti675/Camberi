@@ -21,11 +21,11 @@ const repos: Repo[] = [
     href: 'https://github.com/firecmsco/firecms',
   },
   {
-    name: 'Rebase',
-    path: 'rebase.pro',
+    name: 'Corabase',
+    path: 'corabase.dev',
     ...t.openSource.repos.rebase,
     tags: ['Postgres', 'SDK', 'Realtime'],
-    href: 'https://rebase.pro',
+    href: 'https://corabase.dev',
   },
   {
     name: 'Neat',

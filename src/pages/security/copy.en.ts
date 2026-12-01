@@ -3,7 +3,7 @@
    The page a buyer's IT or compliance person opens before a call. Its whole
    value is that it does not overclaim: every sentence here is either
    something already visible in the work (the handover model, the repositories,
-   how access is enforced in Rebase, medicalmotion's regulatory context) or a
+   how access is enforced in Corabase, medicalmotion's regulatory context) or a
    commitment that costs one email to honour (an NDA, a DPA, a subprocessor
    list, telling a client when something has gone wrong).
 
@@ -50,7 +50,7 @@ const blocks: SecurityBlock[] = [
     id: 'access',
     title: 'How access is enforced',
     body: [
-      'Where we design the data layer, authorisation is enforced by the database rather than by application code. Rebase — the Postgres backend we wrote and run for our own products and for client systems built on it — puts every access rule in Postgres row-level security, so a route handler that forgets a check cannot return another tenant’s rows. SustenTalent’s multi-tenant data is separated this way.',
+      'Where we design the data layer, authorisation is enforced by the database rather than by application code. Corabase — the Postgres backend we wrote and run for our own products and for client systems built on it — puts every access rule in Postgres row-level security, so a route handler that forgets a check cannot return another tenant’s rows. SustenTalent’s multi-tenant data is separated this way.',
       'This is an architectural preference with a specific reason behind it: middleware is the part of a system that gets refactored, and a rule that lives in the query planner survives the refactor. It is also the part of our work most easily verified — the policies are in the schema, and the schema is something you own.',
     ],
   },

@@ -68,10 +68,10 @@ const projects: Project[] = [
   {
     id: 'rebase',
     ...t.work.rebase,
-    title: 'Rebase',
+    title: 'Corabase',
     logo: brand('rebase.svg'),
-    href: 'https://rebase.pro',
-    domain: 'rebase.pro',
+    href: 'https://corabase.dev',
+    domain: 'corabase.dev',
     image: '/work/rebase.webp',
     imageSize: { w: 1450, h: 946 },
     glow: 'rgba(0,90,255,0.34)',
@@ -218,7 +218,7 @@ export function Work() {
               /* The media always takes the wider track, whichever side it is on.
                  With one fixed split the image sat in 1.08fr on even rows and
                  0.92fr on odd ones, so FireCMS and SustenTalent rendered 90px
-                 narrower than medicalmotion and Rebase for no reason other than
+                 narrower than medicalmotion and Corabase for no reason other than
                  which way round they alternate. */
               className={`group/row grid grid-cols-1 gap-10 min-[900px]:gap-16 items-center reveal ${
                 i % 2

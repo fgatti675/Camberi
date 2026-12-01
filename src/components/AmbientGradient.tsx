@@ -25,7 +25,7 @@ interface AmbientGradientProps {
  * is never a visible cut edge along the bottom.
  *
  * The offset is element-relative, not absolute scroll — the same thing the
- * dividers on rebase.pro do. It matters more than it sounds: with absolute
+ * dividers on corabase.dev do. It matters more than it sounds: with absolute
  * `scrollY` the contact band was reading a yOffset of roughly 240 by the time
  * anyone saw it, which is far outside the range these cameras were composed
  * for, and the ribbon had drifted out of frame. That is what made the lower

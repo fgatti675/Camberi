@@ -7,13 +7,13 @@ import type { ServiceCopy } from '../services/service';
 export const dataPlatformEs: ServiceCopy = {
   title: 'Un Postgres que es tuyo, y una salida limpia del backend que se te ha quedado pequeño.',
   intro:
-    'Diseño de esquemas, migraciones dolorosas, row-level security y el panel de administración que tu equipo sí usa. Y la implantación de FireCMS y Rebase, hecha por quienes escribieron los frameworks.',
+    'Diseño de esquemas, migraciones dolorosas, row-level security y el panel de administración que tu equipo sí usa. Y la implantación de FireCMS y Corabase, hecha por quienes escribieron los frameworks.',
   meta: 'Normalmente 1–8 semanas · alcance cerrado y plan de hitos la primera semana',
 
   lead: [
     'Un backend gestionado es la decisión correcta al principio y una limitación más tarde. La factura crece con las lecturas y no con el valor, la consulta que ahora necesitas no se puede expresar y las reglas de acceso se han convertido en un fichero que entiende una persona y que nadie quiere tocar. Nada de eso es para alarmarse, y todo eso es motivo para planificar la salida en vez de descubrirla en mitad de una incidencia.',
     'Este encargo es la capa de datos: el esquema, las migraciones, los permisos y las herramientas de encima. A veces son dos semanas sobre un Postgres que ya tienes. A veces es salir entero de Firebase o de otro backend gestionado, ensayado sobre una copia de producción antes de tocar nada de verdad.',
-    'Es también el encargo en el que nuestras propias herramientas son el camino más corto. [Rebase](https://rebase.pro) convierte un Postgres que ya es tuyo en un backend con cada regla de acceso aplicada por la propia base de datos, y [FireCMS](https://firecms.co) es el panel con el que miles de equipos llevan su back office. Escribimos los dos, lo que sobre todo significa que sabemos dónde están sus límites.',
+    'Es también el encargo en el que nuestras propias herramientas son el camino más corto. [Corabase](https://corabase.dev) convierte un Postgres que ya es tuyo en un backend con cada regla de acceso aplicada por la propia base de datos, y [FireCMS](https://firecms.co) es el panel con el que miles de equipos llevan su back office. Escribimos los dos, lo que sobre todo significa que sabemos dónde están sus límites.',
   ],
 
   fit: {
@@ -25,7 +25,7 @@ export const dataPlatformEs: ServiceCopy = {
       'Tus datos están en Firebase, Supabase u otro backend gestionado y has chocado con un muro: una consulta que no puedes escribir, una factura que crece con las lecturas o unas reglas de seguridad que ya no hay quien razone.',
       'Ya tienes Postgres y el esquema ha ido creciendo por acumulación: tres tablas que significan «usuario», columnas que nadie se atreve a borrar y una migración que da miedo lanzar.',
       'Necesitas un control de acceso que sobreviva a un error en el código, que en la práctica significa row-level security y no una comprobación en cada endpoint.',
-      'Usas FireCMS o Rebase, o te los estás planteando, y quieres montarlos contra un esquema real y no contra uno de demo.',
+      'Usas FireCMS o Corabase, o te los estás planteando, y quieres montarlos contra un esquema real y no contra uno de demo.',
       'Tu equipo de operaciones abre la base de datos a pelo, o espera a un ingeniero, porque no hay un panel que puedan usar.',
     ],
     notTitle: 'No encaja',
@@ -91,7 +91,7 @@ export const dataPlatformEs: ServiceCopy = {
       },
       {
         title: 'El panel, configurado',
-        body: 'FireCMS o Rebase contra tu esquema real y con los roles que tu equipo tiene de verdad, para que operaciones deje de abrir la base de datos.',
+        body: 'FireCMS o Corabase contra tu esquema real y con los roles que tu equipo tiene de verdad, para que operaciones deje de abrir la base de datos.',
       },
       {
         title: 'Una URL de staging desde el primer día y demo los viernes',
@@ -103,7 +103,7 @@ export const dataPlatformEs: ServiceCopy = {
       },
       {
         title: 'El repositorio, la infraestructura y las cuentas',
-        body: 'A tu nombre, documentados y con un runbook para lo operativo. Rebase es open source y self-hosted, así que no te quedas atado a ningún proveedor.',
+        body: 'A tu nombre, documentados y con un runbook para lo operativo. Corabase es open source y self-hosted, así que no te quedas atado a ningún proveedor.',
       },
     ],
   },
@@ -155,14 +155,14 @@ export const dataPlatformEs: ServiceCopy = {
       },
       {
         value: 'RLS',
-        label: 'Rebase aplica cada regla de acceso en Postgres y no en un middleware del que te tengas que fiar',
-        source: 'rebase.pro',
-        href: 'https://rebase.pro',
+        label: 'Corabase aplica cada regla de acceso en Postgres y no en un middleware del que te tengas que fiar',
+        source: 'corabase.dev',
+        href: 'https://corabase.dev',
       },
     ],
     body: [
-      '[Rebase](https://rebase.pro) es nuestro backend sobre Postgres: lo apuntas a una base de datos que ya es tuya y te da REST, autenticación, almacenamiento, tiempo real y un panel generado, con cada regla de acceso aplicada por row-level security en lugar de por middleware. Open source, self-hosted y pensado para equipos que prefieren no dejar los datos de producción en la instancia gestionada de otro.',
-      '[SustenTalent](__SUSTENTALENT__) es ese stack en producción: un sitio en Astro con islas de React, un backend Rebase en Cloud Run, Cloud SQL Postgres debajo y control de acceso aplicado por la base de datos y no por el código. Web pública, backend y panel salen de un único repositorio.',
+      '[Corabase](https://corabase.dev) es nuestro backend sobre Postgres: lo apuntas a una base de datos que ya es tuya y te da REST, autenticación, almacenamiento, tiempo real y un panel generado, con cada regla de acceso aplicada por row-level security en lugar de por middleware. Open source, self-hosted y pensado para equipos que prefieren no dejar los datos de producción en la instancia gestionada de otro.',
+      '[SustenTalent](__SUSTENTALENT__) es ese stack en producción: un sitio en Astro con islas de React, un backend Corabase en Cloud Run, Cloud SQL Postgres debajo y control de acceso aplicado por la base de datos y no por el código. Web pública, backend y panel salen de un único repositorio.',
       'Si lo que describes es en realidad un producto entero y no su capa de datos, la forma correcta es el [encargo de producto](__PRODUCT__). Y si todavía no tienes claro que el cambio compense, la [revisión de arquitectura](__REVIEW__) lo responde en dos semanas y por escrito.',
     ],
   },
@@ -172,7 +172,7 @@ export const dataPlatformEs: ServiceCopy = {
     intro: 'Casi todo sobre migraciones, y casi siempre las mismas cinco.',
     items: [
       {
-        q: '¿Hay que usar Rebase o FireCMS?',
+        q: '¿Hay que usar Corabase o FireCMS?',
         a: 'No. Son las herramientas que escribimos, así que conocemos sus límites mejor que nadie, pero muchas veces la respuesta correcta es Postgres a secas con el panel que ya tienes, y te lo diremos. En cualquier caso son open source: nada de esto depende de que nos compres nada.',
       },
       {
@@ -181,7 +181,7 @@ export const dataPlatformEs: ServiceCopy = {
       },
       {
         q: '¿Nuestros datos tienen que salir de donde están?',
-        a: 'Solo si quieres. Esto corre sobre tu infraestructura y tus cuentas, y Rebase es self-hosted, así que la base de datos se queda en la región y con el proveedor que elijas. Dónde tiene que estar esa región suele ser una pregunta legal, y conviene cerrarla la primera semana.',
+        a: 'Solo si quieres. Esto corre sobre tu infraestructura y tus cuentas, y Corabase es self-hosted, así que la base de datos se queda en la región y con el proveedor que elijas. Dónde tiene que estar esa región suele ser una pregunta legal, y conviene cerrarla la primera semana.',
       },
       {
         q: '¿Y el código de la aplicación que habla con el backend antiguo?',

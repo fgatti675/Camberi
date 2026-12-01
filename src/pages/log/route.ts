@@ -10,12 +10,12 @@ export const route: Route = {
     en: {
       title: 'Log — Camberi',
       description:
-        'A dated record of what we shipped: FireCMS, Rebase and Neat releases and changes to this site, each linking to the release, commit or page that proves it.',
+        'A dated record of what we shipped: FireCMS, Corabase and Neat releases and changes to this site, each linking to the release, commit or page that proves it.',
     },
     es: {
       title: 'Registro — Camberi',
       description:
-        'Lo que hemos publicado, con fecha: releases de FireCMS, Rebase y Neat y cambios en esta web, cada uno con enlace a la release, el commit o la página.',
+        'Lo que hemos publicado, con fecha: releases de FireCMS, Corabase y Neat y cambios en esta web, cada uno con enlace a la release, el commit o la página.',
     },
   },
 };

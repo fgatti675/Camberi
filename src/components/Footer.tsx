@@ -26,7 +26,7 @@ function buildColumns(base: string) {
       title: t.footer.built,
       links: [
         { label: 'FireCMS', href: 'https://firecms.co' },
-        { label: 'Rebase', href: 'https://rebase.pro' },
+        { label: 'Corabase', href: 'https://corabase.dev' },
         { label: 'Neat', href: 'https://neat.firecms.co' },
         { label: 'Dadaki', href: 'https://dadaki.com' },
         { label: 'Unbrand.my', href: 'https://unbrand.my' },

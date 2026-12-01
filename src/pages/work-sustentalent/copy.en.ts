@@ -84,7 +84,7 @@ export const sustentalentEn = {
     ],
     items: [
       'The public board — Astro, with React islands only where the page has to do something. It renders for a signed-out visitor, which is a requirement rather than an optimisation.',
-      'The backend and the admin panel — Rebase on Cloud Run, against Cloud SQL Postgres, serving both the data plane and the panel the team lives in.',
+      'The backend and the admin panel — Corabase on Cloud Run, against Cloud SQL Postgres, serving both the data plane and the panel the team lives in.',
       'Derived queues — vacancies to review, employers to contact, candidates to answer — each ordered by what deserves attention rather than by when it arrived.',
       'Weekday crons: scrape vacancies, enrich the company behind each posting, retire postings that have gone stale, poll the mailbox.',
       'A shared mailbox that sends and receives inside the panel over SMTP and IMAP, and deliberately does not delete, archive or mark anything read in the team’s own Gmail. An integration that reaches into somebody’s inbox is one they turn off.',
@@ -116,9 +116,9 @@ export const sustentalentEn = {
     stackLabel: 'Stack',
   },
   facts,
-  stack: ['Astro', 'React', 'Rebase', 'Cloud Run', 'Cloud SQL Postgres', 'Firebase Hosting'],
+  stack: ['Astro', 'React', 'Corabase', 'Cloud Run', 'Cloud SQL Postgres', 'Firebase Hosting'],
   factsNote: [
-    'Rebase, the backend this runs on, is [our own](https://rebase.pro) and open source — which is why the access rules are enforced by Postgres rather than by middleware, and why nobody needs us in order to keep running it.',
+    'Corabase, the backend this runs on, is [our own](https://corabase.dev) and open source — which is why the access rules are enforced by Postgres rather than by middleware, and why nobody needs us in order to keep running it.',
   ],
 
   /* ── The testimonial slot ───────────────────────────────────

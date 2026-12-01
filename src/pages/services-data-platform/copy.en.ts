@@ -5,19 +5,19 @@ import type { ServiceCopy } from '../services/service';
    Search intent: a CTO or lead engineer looking for someone to design a
    Postgres schema, enforce access with row-level security, or move off
    Firebase, Supabase or another managed backend — and, separately, teams
-   looking for FireCMS or Rebase implementation. The last of those is the
+   looking for FireCMS or Corabase implementation. The last of those is the
    one nobody else can claim: we wrote both frameworks. */
 
 export const dataPlatformEn: ServiceCopy = {
   title: 'Postgres you own, and a clean way off the managed backend you have outgrown.',
   intro:
-    'Schema design, painful migrations, row-level security and the admin tooling your team actually uses — plus FireCMS and Rebase implementation from the people who wrote the frameworks.',
+    'Schema design, painful migrations, row-level security and the admin tooling your team actually uses — plus FireCMS and Corabase implementation from the people who wrote the frameworks.',
   meta: 'Typically 1–8 weeks · fixed scope and milestone plan agreed in week one',
 
   lead: [
     'A managed backend is the right decision at the start and a constraint later. The read bill grows with traffic rather than with value, the query you now need cannot be expressed, and the access rules have become a file that one person understands and nobody wants to touch. None of that is a reason to panic, and all of it is a reason to plan the move rather than discover it during an incident.',
     'This engagement is the data layer: the schema, the migrations, the access rules and the tooling on top. Sometimes that is a two-week piece of work on a Postgres database you already have. Sometimes it is a full move off Firebase or another managed backend, rehearsed on a copy of production before anything is run against the real thing.',
-    'It is also the engagement where our own tools are the shortest path. [Rebase](https://rebase.pro) turns a Postgres database you already own into a backend with every access rule enforced by the database itself, and [FireCMS](https://firecms.co) is the admin panel thousands of teams run their back office on. We wrote both, which mostly means we know where their edges are.',
+    'It is also the engagement where our own tools are the shortest path. [Corabase](https://corabase.dev) turns a Postgres database you already own into a backend with every access rule enforced by the database itself, and [FireCMS](https://firecms.co) is the admin panel thousands of teams run their back office on. We wrote both, which mostly means we know where their edges are.',
   ],
 
   fit: {
@@ -29,7 +29,7 @@ export const dataPlatformEn: ServiceCopy = {
       'Your data is in Firebase, Supabase or another managed backend and you have hit a wall: a query you cannot write, a cost line that scales with reads, or security rules nobody can reason about any more.',
       'You already run Postgres and the schema has grown by accretion — three tables that all mean “user”, columns nobody dares drop, and a migration everybody is afraid to run.',
       'You need access control that survives a mistake in application code, which in practice means row-level security rather than a check in every endpoint.',
-      'You are running FireCMS or Rebase, or considering them, and want them set up against a real schema rather than a demo one.',
+      'You are running FireCMS or Corabase, or considering them, and want them set up against a real schema rather than a demo one.',
       'Your operations team opens the database directly, or waits for an engineer, because there is no admin panel they can use.',
     ],
     notTitle: 'Not a good fit',
@@ -95,7 +95,7 @@ export const dataPlatformEn: ServiceCopy = {
       },
       {
         title: 'The admin panel, configured',
-        body: 'FireCMS or Rebase against your real schema, with the roles your team actually has, so operations stop opening the database directly.',
+        body: 'FireCMS or Corabase against your real schema, with the roles your team actually has, so operations stop opening the database directly.',
       },
       {
         title: 'A staging URL from day one, and a Friday demo',
@@ -107,7 +107,7 @@ export const dataPlatformEn: ServiceCopy = {
       },
       {
         title: 'The repo, the infrastructure and the accounts',
-        body: 'In your name, documented, with a runbook for the operational parts. Rebase is open source and self-hosted, so there is no vendor to be left holding.',
+        body: 'In your name, documented, with a runbook for the operational parts. Corabase is open source and self-hosted, so there is no vendor to be left holding.',
       },
     ],
   },
@@ -159,14 +159,14 @@ export const dataPlatformEn: ServiceCopy = {
       },
       {
         value: 'RLS',
-        label: 'Rebase enforces every access rule in Postgres rather than in middleware you have to trust',
-        source: 'rebase.pro',
-        href: 'https://rebase.pro',
+        label: 'Corabase enforces every access rule in Postgres rather than in middleware you have to trust',
+        source: 'corabase.dev',
+        href: 'https://corabase.dev',
       },
     ],
     body: [
-      '[Rebase](https://rebase.pro) is our Postgres backend: point it at a database you already own and you get REST, auth, storage, realtime and a generated admin panel, with every access rule enforced by row-level security rather than by middleware. Open source, self-hosted, and built for teams who would rather not hand production data to somebody else’s managed instance.',
-      '[SustenTalent](__SUSTENTALENT__) is that stack in production — an Astro site with React islands, a Rebase backend on Cloud Run, Cloud SQL Postgres underneath, and access control enforced by the database rather than by application code. Public site, backend and admin panel out of one repository.',
+      '[Corabase](https://corabase.dev) is our Postgres backend: point it at a database you already own and you get REST, auth, storage, realtime and a generated admin panel, with every access rule enforced by row-level security rather than by middleware. Open source, self-hosted, and built for teams who would rather not hand production data to somebody else’s managed instance.',
+      '[SustenTalent](__SUSTENTALENT__) is that stack in production — an Astro site with React islands, a Corabase backend on Cloud Run, Cloud SQL Postgres underneath, and access control enforced by the database rather than by application code. Public site, backend and admin panel out of one repository.',
       'If what you are describing is really a whole product rather than its data layer, the [product engagement](__PRODUCT__) is the right shape. If you are not yet sure the move is worth making, the [architecture review](__REVIEW__) answers that in two weeks and in writing.',
     ],
   },
@@ -176,7 +176,7 @@ export const dataPlatformEn: ServiceCopy = {
     intro: 'Mostly about migrations, and mostly the same five.',
     items: [
       {
-        q: 'Do we have to use Rebase or FireCMS?',
+        q: 'Do we have to use Corabase or FireCMS?',
         a: 'No. They are the tools we wrote, so we know their edges better than anyone, but plain Postgres with an admin you already have is often the right answer and we will say so. The frameworks are open source either way — nothing here depends on you buying anything from us.',
       },
       {
@@ -185,7 +185,7 @@ export const dataPlatformEn: ServiceCopy = {
       },
       {
         q: 'Does our data have to leave where it is now?',
-        a: 'Only if you want it to. This runs on your infrastructure and your accounts; Rebase is self-hosted, so the database stays in the region and under the provider you choose. Where that region has to be is usually a legal question, and it is worth settling in week one.',
+        a: 'Only if you want it to. This runs on your infrastructure and your accounts; Corabase is self-hosted, so the database stays in the region and under the provider you choose. Where that region has to be is usually a legal question, and it is worth settling in week one.',
       },
       {
         q: 'What happens to the application code that talks to the old backend?',
