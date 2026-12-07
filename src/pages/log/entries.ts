@@ -100,8 +100,8 @@ export const entries: LogEntry[] = [
     date: '2026-08-23',
     en: 'Published rls-check, which reads any Postgres catalogue and reports what is actually exposed: RLS switched off, policies that are true for everyone, views that read past the policies underneath them.',
     es: 'Publicado rls-check, que lee el catálogo de cualquier Postgres y dice qué está expuesto de verdad: RLS desactivado, políticas que se cumplen para todo el mundo, vistas que leen por debajo de las políticas de sus tablas.',
-    href: 'https://rebase.pro/blog/2026-08-23-security-that-does-not-depend-on-remembering/',
-    source: 'rebase.pro',
+    href: 'https://corabase.dev/blog/2026-08-23-security-that-does-not-depend-on-remembering/',
+    source: 'corabase.dev',
   },
   {
     date: '2026-08-23',
